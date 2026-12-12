@@ -29,7 +29,7 @@ It brings together food ordering, smart savings, food-waste reduction and group 
 
 🌐 **[Explore the Live Website](https://khalebro.pythonanywhere.com/)**
 
-🎬 **[Watch the Project Demo](https://github.com/aryapatels1809-crypto/KhaLeBro)**
+🎬 **[Watch the Project Demo](https://github.com/user-attachments/assets/5f569235-4e17-4666-acb5-78478cf3158b)**
 
 📂 **[Explore the GitHub Repository](https://github.com/aryapatels1809-crypto/KhaLeBro)**
 
